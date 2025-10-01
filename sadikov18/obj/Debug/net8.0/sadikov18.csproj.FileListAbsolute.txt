@@ -1,0 +1,15 @@
+C:\Users\meshok\source\repos\sadikov18\bin\Debug\net8.0\sadikov18.exe
+C:\Users\meshok\source\repos\sadikov18\bin\Debug\net8.0\sadikov18.deps.json
+C:\Users\meshok\source\repos\sadikov18\bin\Debug\net8.0\sadikov18.runtimeconfig.json
+C:\Users\meshok\source\repos\sadikov18\bin\Debug\net8.0\sadikov18.dll
+C:\Users\meshok\source\repos\sadikov18\bin\Debug\net8.0\sadikov18.pdb
+C:\Users\meshok\source\repos\sadikov18\obj\Debug\net8.0\sadikov18.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\meshok\source\repos\sadikov18\obj\Debug\net8.0\sadikov18.AssemblyInfoInputs.cache
+C:\Users\meshok\source\repos\sadikov18\obj\Debug\net8.0\sadikov18.AssemblyInfo.cs
+C:\Users\meshok\source\repos\sadikov18\obj\Debug\net8.0\sadikov18.csproj.CoreCompileInputs.cache
+C:\Users\meshok\source\repos\sadikov18\obj\Debug\net8.0\sadikov18.sourcelink.json
+C:\Users\meshok\source\repos\sadikov18\obj\Debug\net8.0\sadikov18.dll
+C:\Users\meshok\source\repos\sadikov18\obj\Debug\net8.0\refint\sadikov18.dll
+C:\Users\meshok\source\repos\sadikov18\obj\Debug\net8.0\sadikov18.pdb
+C:\Users\meshok\source\repos\sadikov18\obj\Debug\net8.0\sadikov18.genruntimeconfig.cache
+C:\Users\meshok\source\repos\sadikov18\obj\Debug\net8.0\ref\sadikov18.dll
